@@ -1,12 +1,12 @@
 # Korea in History 개인정보처리방침 / Privacy Policy
 
-시행일 / Effective date: 2026-12-14 · 개정일 / Revised: 2026-12-17
+시행일 / Effective date: 2026-12-14 · 개정일 / Revised: 2026-12-19
 
 [English](#en) · [日本語](#ja)
 
 ## 한국어 {#ko}
 
-Korea in History(`com.next2great.koreainhistory`, 이하 “앱”)는 한국사를 짧은 이야기와 연표로 읽는 Android 앱입니다. 회원가입이 없으며, 운영자는 이용자의 개인정보를 수집하거나 운영자의 서버로 전송하지 않습니다. 탐색 목록 맨 아래와 이야기 끝에 Google AdMob 배너 광고가 표시됩니다. 이용 통계와 오류 보고 도구는 사용하지 않습니다.
+Korea in History(`com.next2great.koreainhistory`, 이하 “앱”)는 한국사를 짧은 이야기와 연표로 읽는 Android 앱입니다. 회원가입이 없으며, 운영자는 이용자의 개인정보를 수집하거나 운영자의 서버로 전송하지 않습니다. 탐색 목록 맨 아래와 이야기 끝에 Google AdMob 배너 광고가 표시되고, 아직 도착하지 않은 이야기를 이용자가 원할 때 보상형 광고를 보고 열 수 있습니다. 이용 통계와 오류 보고 도구는 사용하지 않습니다.
 
 ### 기기에 저장하는 정보
 
@@ -22,7 +22,7 @@ Korea in History(`com.next2great.koreainhistory`, 이하 “앱”)는 한국사
 
 ### 광고 (Google AdMob)
 
-탐색 목록 맨 아래와 이야기 끝에 배너 광고가 한 개씩 표시되며, 이야기 본문 사이에는 넣지 않습니다. 개발·테스트용 앱은 Google의 공개 테스트 광고를 씁니다.
+탐색 목록 맨 아래와 이야기 끝에 배너 광고가 한 개씩 표시되며, 이야기 본문 사이에는 넣지 않습니다. 아직 도착하지 않은 이야기 화면에서 이용자가 버튼을 누를 때만 보상형 광고가 나오며, 끝까지 보면 그 이야기 한 편이 열립니다. 어떤 이야기를 열었는지는 기기에만 저장됩니다. 개발·테스트용 앱은 Google의 공개 테스트 광고를 씁니다.
 
 광고를 요청하고 표시하는 과정에서 Google과 광고 파트너는 광고 식별자, IP 주소, 대략적인 위치와 기기·네트워크
 정보, 광고 노출·클릭 및 진단 정보 등을 광고 제공·측정과 부정행위 방지 목적으로 처리할 수 있습니다.
@@ -48,7 +48,7 @@ Korea in History(`com.next2great.koreainhistory`, 이하 “앱”)는 한국사
 
 ## English {#en}
 
-Korea in History (`com.next2great.koreainhistory`, “the app”) is an Android app for reading Korean history through short stories and a timeline. The app has no accounts, and the operator does not collect your personal data or send it to an operator-controlled server. Google AdMob banner ads are shown at the bottom of the Explore list and at the end of each story. The app contains no usage analytics or crash reporting tools.
+Korea in History (`com.next2great.koreainhistory`, “the app”) is an Android app for reading Korean history through short stories and a timeline. The app has no accounts, and the operator does not collect your personal data or send it to an operator-controlled server. Google AdMob banner ads are shown at the bottom of the Explore list and at the end of each story, and you can choose to watch a rewarded ad to open a story that has not arrived yet. The app contains no usage analytics or crash reporting tools.
 
 ### Information stored on your device
 
@@ -64,7 +64,7 @@ The app does not request access to your location, contacts, camera or microphone
 
 ### Ads (Google AdMob)
 
-One banner ad is shown at the bottom of the Explore list and one at the end of each story; ads are never placed inside a story. Development and test builds use Google's public test ads.
+One banner ad is shown at the bottom of the Explore list and one at the end of each story; ads are never placed inside a story. A rewarded ad plays only when you tap the button on a story that has not arrived yet; watching it to the end opens that one story. Which stories you have opened is stored only on your device. Development and test builds use Google's public test ads.
 
 To request and show ads, Google and its advertising partners may process your advertising ID, IP address, approximate location, device and network information, and ad impression, click and diagnostic data to deliver and measure ads and to prevent fraud. Where consent is required, the app asks for your choice through Google's User Messaging Platform (UMP), and you can change it under Settings › Ad privacy settings when shown. You can reset or delete your advertising ID in Android settings. See [Google's Privacy Policy](https://policies.google.com/privacy) and [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/ads).
 
@@ -85,7 +85,7 @@ If the information we process changes, we update this page first and revise the 
 
 ## 日本語 {#ja}
 
-Korea in History（`com.next2great.koreainhistory`、以下「本アプリ」）は、韓国の歴史を短い話と年表で読むAndroidアプリです。会員登録はなく、運営者が利用者の個人情報を収集したり運営者のサーバーへ送信したりすることはありません。探す画面の一覧の最後と各話の最後にGoogle AdMobのバナー広告が表示されます。利用統計とエラー報告のツールは使用していません。
+Korea in History（`com.next2great.koreainhistory`、以下「本アプリ」）は、韓国の歴史を短い話と年表で読むAndroidアプリです。会員登録はなく、運営者が利用者の個人情報を収集したり運営者のサーバーへ送信したりすることはありません。探す画面の一覧の最後と各話の最後にGoogle AdMobのバナー広告が表示されます。まだ届いていない話は、利用者が希望する場合にリワード広告を見て開くことができます。利用統計とエラー報告のツールは使用していません。
 
 ### 端末に保存する情報
 
@@ -101,7 +101,7 @@ Korea in History（`com.next2great.koreainhistory`、以下「本アプリ」）
 
 ### 広告（Google AdMob）
 
-探す画面の一覧の最後と各話の最後にバナー広告を1つずつ表示します。本文の途中には表示しません。開発・テスト版はGoogleの公開テスト広告を使用します。
+探す画面の一覧の最後と各話の最後にバナー広告を1つずつ表示します。本文の途中には表示しません。まだ届いていない話の画面でボタンを押したときだけリワード広告が流れ、最後まで見るとその話が1話開きます。どの話を開いたかは端末内にのみ保存されます。開発・テスト版はGoogleの公開テスト広告を使用します。
 
 広告の配信と表示のため、Googleとその広告パートナーが、広告ID、IPアドレス、おおよその位置、端末とネットワークの情報、広告の表示・クリック・診断の情報などを、広告の配信・測定と不正防止の目的で扱う場合があります。同意が必要な地域では、GoogleのUser Messaging Platform（UMP）で選択をお願いし、表示されている場合は設定の「広告のプライバシー設定」で変更できます。広告IDはAndroidの設定でリセットまたは削除できます。詳しくは[Googleプライバシーポリシー](https://policies.google.com/privacy)と[Googleの広告に関するポリシー](https://policies.google.com/technologies/ads)をご覧ください。
 
