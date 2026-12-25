@@ -1,8 +1,8 @@
 # Korea in History 개인정보처리방침 / Privacy Policy
 
-시행일 / Effective date: 2026-12-14 · 개정일 / Revised: 2026-12-19
+시행일 / Effective date: 2026-12-14 · 개정일 / Revised: 2026-12-25
 
-[English](#en) · [日本語](#ja)
+[English](#en) · [日本語](#ja) · [繁體中文](#zh-Hant) · [Español](#es) · [Português](#pt)
 
 ## 한국어 {#ko}
 
@@ -119,3 +119,114 @@ Korea in History（`com.next2great.koreainhistory`、以下「本アプリ」）
 ### 変更とお問い合わせ
 
 取り扱う情報が変わる場合は、先にこのページを更新し、日付を改めます。お問い合わせ：[next2great.dev@gmail.com](mailto:next2great.dev@gmail.com)
+
+## 繁體中文 {#zh-Hant}
+
+Korea in History（`com.next2great.koreainhistory`，以下稱「本應用程式」）是一款以短篇故事和年表閱讀韓國史的 Android 應用程式。本應用程式不需註冊帳號，營運者不會蒐集你的個人資料，也不會把資料傳送到營運者的伺服器。「探索」清單底部和每則故事結尾會顯示 Google AdMob 橫幅廣告；你也可以自行選擇觀看獎勵廣告，開啟尚未送達的故事。本應用程式不使用使用統計或錯誤回報工具。
+
+### 儲存在裝置上的資訊
+
+已送達的故事、開啟過和讀完的故事、閱讀位置、收藏的故事，以及語言、文字大小、主題和通知設定，都只儲存在你的裝置上。依你的 Android 備份設定，這些資訊可能會包含在你的 Google 帳戶備份中，或在轉移到新裝置時一併轉移。營運者無法查看備份的資料。
+
+### 權限
+
+- **通知：** 只有在你開啟每日故事通知時才會使用。通知在裝置上排程，你可以隨時在設定中關閉。
+- **開機時執行：** 用於在裝置重新啟動後重新排定通知時間。
+- **網際網路與廣告 ID：** 只用於載入和顯示廣告。故事和年表都內建在應用程式中，離線也能閱讀。
+
+本應用程式不會要求位置、聯絡人、相機或麥克風的權限。
+
+### 廣告（Google AdMob）
+
+「探索」清單底部和每則故事結尾各顯示一則橫幅廣告，故事內文中間不會放廣告。只有當你在尚未送達的故事畫面按下按鈕時，才會播放獎勵廣告；看完後會開啟那一則故事。你開啟過哪些故事只會儲存在裝置上。開發與測試版本使用 Google 的公開測試廣告。
+
+為了請求和顯示廣告，Google 及其廣告合作夥伴可能會處理你的廣告 ID、IP 位址、大概位置、裝置與網路資訊，以及廣告曝光、點擊和診斷資料，用於放送和評估廣告以及防止詐欺。在需要取得同意的地區，本應用程式會透過 Google 的 User Messaging Platform（UMP）請你選擇；設定中顯示廣告隱私權設定時，你可以在那裡變更選擇。你也可以在 Android 設定中重設或刪除廣告 ID。詳情請參閱 [Google 隱私權政策](https://policies.google.com/privacy)和 [Google 如何使用採用其服務的網站或應用程式所提供的資訊](https://policies.google.com/technologies/ads)。
+
+### 其他應用程式與服務
+
+- **Google Play：** 用於檢查是否有新版本，以及開啟評分畫面和開發者的其他應用程式。Google 的處理方式適用 [Google 隱私權政策](https://policies.google.com/privacy)。
+- **開發者的其他應用程式：** 本應用程式會在裝置上確認清單中的應用程式是否已安裝，以及裝置回報的國家，以便顯示合適的應用程式。確認結果不會儲存，也不會傳送。
+- **資料來源連結：** 點選後會在瀏覽器中開啟，該網站可能會處理連線資訊。
+- **聯絡與錯誤回報：** 本應用程式會在你選擇的郵件應用程式中開啟草稿，並填入應用程式版本、裝置型號和 Android 版本。只有在你自行寄出時才會傳送，寄出前也可以刪除這些內容。收到的郵件只用於回覆和修正錯誤。
+
+### 保存與刪除
+
+清除應用程式資料或解除安裝後，裝置上的資訊就會移除。Android 備份中的資料可以在 Google 帳戶的備份設定中刪除。如果希望刪除你寄給我們的郵件，請寫信到以下地址。
+
+### 變更與聯絡
+
+如果處理的資訊有所變更，我們會先更新本頁並修改日期。聯絡方式：[next2great.dev@gmail.com](mailto:next2great.dev@gmail.com)
+
+## Español {#es}
+
+Korea in History (`com.next2great.koreainhistory`, «la aplicación») es una aplicación de Android para leer la historia de Corea con relatos cortos y una cronología. No tiene cuentas de usuario, y el operador no recopila tus datos personales ni los envía a un servidor propio. Al final de la lista de Explorar y al final de cada relato se muestran anuncios de banner de Google AdMob, y puedes elegir ver un anuncio con recompensa para abrir un relato que aún no ha llegado. La aplicación no incluye herramientas de estadísticas de uso ni de informes de errores.
+
+### Información guardada en tu dispositivo
+
+Los relatos recibidos, los que has abierto o terminado, el punto de lectura, los relatos guardados y tus ajustes de idioma, tamaño del texto, tema y notificaciones se guardan solo en tu dispositivo. Según tus ajustes de copia de seguridad de Android, pueden incluirse en la copia de tu cuenta de Google o en el traspaso a un dispositivo nuevo. El operador no puede ver los datos de esas copias.
+
+### Permisos
+
+- **Notificaciones:** se usan solo si activas el aviso diario con un relato. Se programan en tu dispositivo y puedes desactivarlas en Ajustes cuando quieras.
+- **Ejecutarse al iniciar:** sirve para volver a programar el aviso cuando se reinicia el dispositivo.
+- **Internet e ID de publicidad:** se usan solo para cargar y mostrar anuncios. Los relatos y la cronología vienen en la aplicación y se pueden leer sin conexión.
+
+La aplicación no pide acceso a tu ubicación, contactos, cámara ni micrófono.
+
+### Anuncios (Google AdMob)
+
+Se muestra un anuncio de banner al final de la lista de Explorar y otro al final de cada relato; nunca hay anuncios en medio de un relato. El anuncio con recompensa solo se reproduce cuando tocas el botón en un relato que aún no ha llegado; si lo ves hasta el final, se abre ese relato. Qué relatos has abierto se guarda solo en tu dispositivo. Las versiones de desarrollo y de prueba usan los anuncios de prueba públicos de Google.
+
+Para solicitar y mostrar anuncios, Google y sus socios publicitarios pueden tratar tu ID de publicidad, la dirección IP, la ubicación aproximada, información del dispositivo y de la red, y datos de impresiones, clics y diagnóstico, con el fin de ofrecer y medir anuncios y evitar el fraude. Donde se requiere consentimiento, la aplicación te pide tu elección mediante la User Messaging Platform (UMP) de Google, y puedes cambiarla en los ajustes de privacidad de anuncios cuando aparezcan en Ajustes. Puedes restablecer o eliminar tu ID de publicidad en los ajustes de Android. Consulta la [Política de Privacidad de Google](https://policies.google.com/privacy) y [cómo utiliza Google la información de los sitios o las aplicaciones que usan sus servicios](https://policies.google.com/technologies/ads).
+
+### Otras aplicaciones y servicios
+
+- **Google Play:** se usa para comprobar si hay una versión nueva y para abrir la pantalla de valoración y las demás aplicaciones del desarrollador. El tratamiento que hace Google se rige por la [Política de Privacidad de Google](https://policies.google.com/privacy).
+- **Más aplicaciones del desarrollador:** la aplicación comprueba en tu dispositivo si las aplicaciones de la lista están instaladas y qué país indica el dispositivo, para mostrar las adecuadas. El resultado no se guarda ni se envía.
+- **Enlaces a las fuentes:** se abren en tu navegador cuando los tocas. El sitio web puede tratar información de la conexión.
+- **Contacto y avisos de errores:** la aplicación abre un borrador en la aplicación de correo que elijas, con la versión de la aplicación, el modelo del dispositivo y la versión de Android. Solo se envía si tú lo envías, y antes puedes borrar esos datos. Los mensajes se usan solo para responder y corregir errores.
+
+### Conservación y eliminación
+
+La información de tu dispositivo se elimina al borrar los datos de la aplicación o al desinstalarla. Los datos de una copia de seguridad de Android se pueden borrar en los ajustes de copia de tu cuenta de Google. Si quieres que borremos un mensaje que nos enviaste, escribe a la dirección de abajo.
+
+### Cambios y contacto
+
+Si cambia la información que tratamos, actualizaremos primero esta página y su fecha. Contacto: [next2great.dev@gmail.com](mailto:next2great.dev@gmail.com)
+
+## Português {#pt}
+
+Korea in History (`com.next2great.koreainhistory`, “o aplicativo”) é um aplicativo Android para ler a história da Coreia em relatos curtos e numa cronologia. Não há contas de usuário, e o operador não coleta seus dados pessoais nem os envia a um servidor próprio. No fim da lista de Explorar e no fim de cada relato são exibidos anúncios de banner do Google AdMob, e você pode escolher assistir a um anúncio premiado para abrir um relato que ainda não chegou. O aplicativo não inclui ferramentas de estatísticas de uso nem de relatórios de erros.
+
+### Informações guardadas no seu dispositivo
+
+Os relatos recebidos, os que você abriu ou terminou, o ponto de leitura, os relatos salvos e suas configurações de idioma, tamanho do texto, tema e notificações ficam guardados só no seu dispositivo. Conforme suas configurações de backup do Android, eles podem ser incluídos no backup da sua Conta do Google ou na transferência para um dispositivo novo. O operador não pode ver os dados desses backups.
+
+### Permissões
+
+- **Notificações:** usadas só se você ativar o aviso diário com um relato. Elas são agendadas no seu dispositivo, e você pode desativá-las em Configurações quando quiser.
+- **Executar na inicialização:** serve para agendar de novo o aviso depois que o dispositivo é reiniciado.
+- **Internet e ID de publicidade:** usados só para carregar e exibir anúncios. Os relatos e a cronologia vêm no aplicativo e podem ser lidos sem internet.
+
+O aplicativo não pede acesso à sua localização, aos contatos, à câmera nem ao microfone.
+
+### Anúncios (Google AdMob)
+
+É exibido um anúncio de banner no fim da lista de Explorar e outro no fim de cada relato; nunca há anúncios no meio de um relato. O anúncio premiado só é reproduzido quando você toca no botão em um relato que ainda não chegou; se você assistir até o fim, esse relato é aberto. Quais relatos você abriu fica guardado só no seu dispositivo. As versões de desenvolvimento e de teste usam os anúncios de teste públicos do Google.
+
+Para solicitar e exibir anúncios, o Google e seus parceiros de publicidade podem tratar seu ID de publicidade, o endereço IP, a localização aproximada, informações do dispositivo e da rede e dados de impressões, cliques e diagnóstico, para veicular e medir anúncios e evitar fraudes. Onde o consentimento é exigido, o aplicativo pede sua escolha por meio da User Messaging Platform (UMP) do Google, e você pode mudá-la nas configurações de privacidade de anúncios quando elas aparecerem em Configurações. Você pode redefinir ou excluir seu ID de publicidade nas configurações do Android. Veja a [Política de Privacidade do Google](https://policies.google.com/privacy) e [como o Google usa informações de sites ou aplicativos que utilizam seus serviços](https://policies.google.com/technologies/ads).
+
+### Outros aplicativos e serviços
+
+- **Google Play:** usado para verificar se há uma versão nova e para abrir a tela de avaliação e os outros aplicativos do desenvolvedor. O tratamento feito pelo Google segue a [Política de Privacidade do Google](https://policies.google.com/privacy).
+- **Mais aplicativos do desenvolvedor:** o aplicativo verifica no seu dispositivo se os aplicativos da lista estão instalados e qual país o dispositivo informa, para mostrar os adequados. O resultado não é guardado nem enviado.
+- **Links para as fontes:** abrem no seu navegador quando você toca neles. O site pode tratar informações da conexão.
+- **Contato e avisos de erros:** o aplicativo abre um rascunho no aplicativo de e-mail que você escolher, com a versão do aplicativo, o modelo do dispositivo e a versão do Android. Ele só é enviado se você o enviar, e antes você pode apagar esses dados. As mensagens são usadas só para responder e corrigir erros.
+
+### Conservação e exclusão
+
+As informações do seu dispositivo são removidas quando você limpa os dados do aplicativo ou o desinstala. Os dados de um backup do Android podem ser excluídos nas configurações de backup da sua Conta do Google. Se quiser que apaguemos uma mensagem que você nos enviou, escreva para o endereço abaixo.
+
+### Mudanças e contato
+
+Se mudarem as informações que tratamos, atualizaremos primeiro esta página e sua data. Contato: [next2great.dev@gmail.com](mailto:next2great.dev@gmail.com)
